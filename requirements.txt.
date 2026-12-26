@@ -1,0 +1,26 @@
+# Data Processing
+numpy
+pandas
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# Natural Language Processing
+nltk
+gensim
+
+# Deep Learning
+tensorflow
+torch
+
+# Transformer Models
+transformers
+tokenizers
+
+# Jupyter Notebook
+jupyter
+ipykernel
